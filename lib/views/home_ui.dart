@@ -1,5 +1,6 @@
 // ignore_for_file: sort_child_properties_last
 
+import 'package:flutter_sau_welcome_app/views/login_ui.dart';
 import 'package:material_ui/material_ui.dart';
 
 class HomeUi extends StatelessWidget {
@@ -56,7 +57,15 @@ class HomeUi extends StatelessWidget {
             ),
             // ปุ่ม ElevatedButton ที่มีพื้นหลังสีดำ มีข้อความว่า Login
             ElevatedButton(
-              onPressed: () {},
+              onPressed: () {
+                // เปิดไปหน้า LoginUi แบบย้อนกลับได้
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => LoginUi(),
+                  ),
+                );
+              },
               child: Text(
                 'Login',
                 style: TextStyle(
