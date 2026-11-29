@@ -1,6 +1,7 @@
 // ignore_for_file: sort_child_properties_last
 
 import 'package:flutter_sau_welcome_app/views/forgot_ui.dart';
+import 'package:flutter_sau_welcome_app/views/home_ui.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
@@ -36,7 +37,14 @@ class _LoginUiState extends State<LoginUi> {
                         child: OutlinedButton(
                           onPressed: () {
                             // ย้อนกลับไปหน้าก่อนหน้า
-                            Navigator.pop(context);
+                            // Navigator.pop(context);
+                            // เปลี่ยนไปเป็นการเปิดแบบย้อนกลับไม่ได้ไปที่หน้า HomeUi
+                            Navigator.pushReplacement(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) => HomeUi(),
+                              ),
+                            );
                           },
                           child: Icon(
                             Icons.arrow_back_ios_new,

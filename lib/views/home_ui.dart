@@ -59,7 +59,8 @@ class HomeUi extends StatelessWidget {
             ElevatedButton(
               onPressed: () {
                 // เปิดไปหน้า LoginUi แบบย้อนกลับได้
-                Navigator.push(
+                // เปลี่ยนเป็นเปิดไปแบบย้อนกลับไม่ได้ไปที่หน้าจอ LoginUi
+                Navigator.pushReplacement(
                   context,
                   MaterialPageRoute(
                     builder: (context) => LoginUi(),

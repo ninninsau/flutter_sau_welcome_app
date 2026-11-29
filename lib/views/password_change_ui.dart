@@ -49,12 +49,11 @@ class PasswordChangeUi extends StatelessWidget {
             ElevatedButton(
               onPressed: () {
                 //เปิดไปหน้า LoginUi แบบย้อนกลับไม่ได้
-                Navigator.pushReplacement(
+                Navigator.pushAndRemoveUntil(
                   context,
-                  MaterialPageRoute(
-                    builder: (context) => const LoginUi(),
-                  ),
-                );                
+                  MaterialPageRoute(builder: (context) => LoginUi()),
+                  (route) => false,
+                );            
               },
               child: Text(
                 'Back to Login',
